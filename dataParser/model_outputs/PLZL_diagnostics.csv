@@ -1,0 +1,2 @@
+secid,model_test_years,refit_every_days,refit_count,train_start,initial_train_end,final_train_end,test_start,test_end,train_rows_initial,train_rows_final,test_rows,decomposition_method,num_product_functions,arima_order,reconstruction_mae,reconstruction_max_abs_error,price_scale_events
+PLZL,3,1,763,2021-07-01,2023-05-12,2026-05-14,2023-05-15,2026-05-15,454,1216,763,PyLMD,5,"(1, 1, 1)",1.0368314394183568e-13,4.547473508864641e-13,1
